@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هۆتێل ئاوا هەولێر | دیمۆی فرۆشی وێب‌سایت</title>
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --surface: #ffffff;
+      --ink: #1d1f22;
+      --muted: #5d626a;
+      --gold: #a67c37;
+      --gold-soft: #efe5d3;
+      --border: #e5dfd3;
+      --dark: #16181c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(247, 244, 238, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 14px 0;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.3px; }
+    .brand span { color: var(--gold); }
+    .lang-bar { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      padding: 6px 12px; border-radius: 999px; cursor: pointer; font-size: 0.88rem;
+    }
+    .lang-btn.active { background: var(--dark); color: #fff; border-color: var(--dark); }
+    .hero { padding: 56px 0 40px; display: grid; gap: 24px; }
+    .badge {
+      display: inline-block; background: var(--gold-soft); color: #6d4e1b;
+      padding: 5px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.2; }
+    .lead { color: var(--muted); max-width: 720px; font-size: 1.05rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; text-decoration: none;
+      font-weight: 700; font-size: 0.95rem; border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--gold); color: #fff; }
+    .btn-dark { background: var(--dark); color: #fff; }
+    .btn-light { background: var(--surface); color: var(--ink); border-color: var(--border); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px; margin: 28px 0 56px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card-media { width: 100%; height: 180px; background: var(--gold-soft); }
+    .card-media svg { width: 100%; height: 100%; display: block; }
+    .card-body { padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .price { font-size: 1.35rem; font-weight: 800; color: var(--gold); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    footer {
+      background: var(--dark); color: #e8e6e1; padding: 32px 0; margin-top: 24px;
+    }
+    .footer-row {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center;
+    }
+    .note { font-size: 0.85rem; color: #b9b5ad; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">AVA ERBIL <span>DEMO</span></div>
+      <div class="lang-bar" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="ku">کوردی</button>
+        <button class="lang-btn" data-lang="ar">العربية</button>
+        <button class="lang-btn" data-lang="fa">فارسی</button>
+        <button class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div><span class="badge" id="t-badge">نموونەی دیمۆی فرۆشی وێب‌سایت — هەولێر</span></div>
+      <h1 id="t-title">هۆتێل ئاوا هەولێر؛ میوانداری مۆدێرن بۆ هەموو گەشتیاران</h1>
+      <p class="lead" id="t-lead">
+        ئەم پەڕەیە دیمۆی وایت‌لیبڵە بۆ خاوەن هۆتێلەکانی هەولێر تا بە چوار زمان، نرخی ڕوون و پەیوەندیی ڕاستەوخۆ سەرنجی میوانەکان ڕابکێشن.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" id="btn-wa" href="https://wa.me/9647504340441" target="_blank" rel="noopener">واتس‌ئاپ: @Aminsystem1</a>
+        <a class="btn btn-dark" id="btn-call" href="tel:+9647504340441">پەیوەندی: 07504340441</a>
+        <button class="btn btn-light" id="btn-order" type="button">داواکاری وێب‌سایت</button>
+      </div>
+    </section>
+
+    <section class="grid" id="rooms"></section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>
+        <div id="t-footer">دیمۆی بازرگانی بە ناوی هۆتێل ئاوا — ئەمین سیستەم (@Aminsystem1)</div>
+        <div class="note" id="t-note">پێش ڕادەستکردنی کۆتایی، ناو، وێنە و نرخەکانی هۆتێلی خۆتان جێگیر دەکرێن.</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/9647504340441" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-light" href="tel:+9647504340441">07504340441</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PHONE_INTL = "9647504340441";
+    const WA_HANDLE = "@Aminsystem1";
+
+    const ART = {
+      deluxe: `
+        <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Deluxe room illustration">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#222730"/>
+              <stop offset="100%" stop-color="#4c3d24"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="320" fill="url(#g1)"/>
+          <rect x="90" y="65" width="420" height="115" rx="10" fill="#efe5d3" opacity="0.22"/>
+          <rect x="120" y="165" width="360" height="95" rx="14" fill="#f7f4ee"/>
+          <rect x="145" y="138" width="135" height="44" rx="10" fill="#d9c6a3"/>
+          <rect x="320" y="138" width="135" height="44" rx="10" fill="#d9c6a3"/>
+          <circle cx="525" cy="80" r="24" fill="#a67c37" opacity="0.85"/>
+        </svg>`,
+      family: `
+        <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Family suite illustration">
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3a2f1e"/>
+              <stop offset="100%" stop-color="#a67c37"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="320" fill="url(#g2)"/>
+          <rect x="70" y="155" width="290" height="105" rx="16" fill="#f7f4ee"/>
+          <rect x="390" y="120" width="140" height="140" rx="14" fill="#efe5d3"/>
+          <rect x="105" y="90" width="160" height="50" rx="10" fill="#efe5d3" opacity="0.65"/>
+        </svg>`,
+      vip: `
+        <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VIP package illustration">
+          <defs>
+            <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#14171c"/>
+              <stop offset="100%" stop-color="#7c5a22"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="320" fill="url(#g3)"/>
+          <polygon points="300,52 332,118 405,128 352,178 365,250 300,215 235,250 248,178 195,128 268,118" fill="#e6c483"/>
+          <circle cx="95" cy="95" r="36" fill="#efe5d3" opacity="0.18"/>
+          <circle cx="515" cy="235" r="46" fill="#efe5d3" opacity="0.16"/>
+        </svg>`
+    };
+
+    const I18N = {
+      ku: {
+        dir: "rtl", lang: "ckb",
+        badge: "نموونەی دیمۆی فرۆشی وێب‌سایت — هەولێر",
+        title: "هۆتێل ئاوا هەولێر؛ میوانداری مۆدێرن بۆ هەموو گەشتیاران",
+        lead: "ئەم پەڕەیە دیمۆی وایت‌لیبڵە بۆ خاوەن هۆتێلەکانی هەولێر تا بە چوار زمان، نرخی ڕوون و پەیوەندیی ڕاستەوخۆ سەرنجی میوانەکان ڕابکێشن.",
+        wa: `واتس‌ئاپ: ${WA_HANDLE}`,
+        call: "پەیوەندی: 07504340441",
+        order: "داواکاری وێب‌سایت",
+        footer: `دیمۆی بازرگانی بە ناوی هۆتێل ئاوا — ${WA_HANDLE}`,
+        note: "پێش ڕادەستکردنی کۆتایی، ناو، وێنە و نرخەکانی هۆتێلی خۆتان جێگیر دەکرێن.",
+        waMsg: "سڵاو، دەمەوێت وێب‌سایتی تایبەت بە هۆتێلەکەم لە هەولێر بە شێوازی دیمۆی ئاوا داوا بکەم.",
+        rooms: [
+          { art: "deluxe", name: "ژووری دیلۆکس", price: "$42.5 / شەو", desc: "نزیک قەڵای هەولێر، وای‌فای خێرا و بەیانیانی ئامادە." },
+          { art: "family", name: "سویتی خێزانی", price: "$65 / شەو", desc: "گونجاو بۆ خێزانەکان و گەشتیارانی بەکۆمەڵ، دوو ژوور و هۆڵی دانیشتن." },
+          { art: "vip", name: "پاکێجی VIP", price: "$95 / شەو", desc: "گواستنەوەی فڕۆکەخانە و خزمەتگوزاری ٢٤ کاتژمێری." }
+        ]
+      },
+      ar: {
+        dir: "rtl", lang: "ar",
+        badge: "نموذج تجريبي لتسويق المواقع — أربيل",
+        title: "فندق آوا أربيل؛ ضيافة عصرية لجميع المسافرين والزوار",
+        lead: "صفحة عرض جاهزة لأصحاب الفنادق في أربيل بأربع لغات مع تسعير واضح وتواصل مباشر عبر واتساب والاتصال.",
+        wa: `واتساب: ${WA_HANDLE}`,
+        call: "اتصال: 07504340441",
+        order: "طلب تصميم الموقع",
+        footer: `عرض تجريبي باسم فندق آوا — ${WA_HANDLE}`,
+        note: "يتم استبدال الاسم والصور والأسعار ببيانات فندقك قبل التسليم النهائي.",
+        waMsg: "مرحباً، أرغب بطلب موقع إلكتروني لفندقي في أربيل على غرار نموذج آوا.",
+        rooms: [
+          { art: "deluxe", name: "غرفة ديلوكس", price: "$42.5 / ليلة", desc: "قريبة من قلعة أربيل مع إنترنت سريع وإفطار." },
+          { art: "family", name: "جناح عائلي", price: "$65 / ليلة", desc: "مناسب للعائلات والمجموعات مع غرفتين وصالة معيشة." },
+          { art: "vip", name: "باقة VIP", price: "$95 / ليلة", desc: "استقبال من المطار وخدمة على مدار الساعة." }
+        ]
+      },
+      fa: {
+        dir: "rtl", lang: "fa",
+        badge: "دموی بازاریابی طراحی سایت — اربیل",
+        title: "هتل آوا اربیل؛ اقامت مدرن ویژه همه مسافران و مهمانان",
+        lead: "صفحه نمونه وایت‌لیبل برای مدیران هتل‌های اربیل با چهار زبان، شفافیت نرخ و ارتباط مستقیم واتس‌اپ و تماس.",
+        wa: `واتس‌اپ: ${WA_HANDLE}`,
+        call: "تماس: 07504340441",
+        order: "سفارش وب‌سایت هتل",
+        footer: `دموی تجاری با نام هتل آوا — ${WA_HANDLE}`,
+        note: "پیش از تحویل نهایی، نام، تصاویر و نرخ‌های هتل شما جایگزین می‌شوند.",
+        waMsg: "سلام، می‌خواهم وب‌سایت اختصاصی هتل خود در اربیل را به سبک دمو سفارش دهم.",
+        rooms: [
+          { art: "deluxe", name: "اتاق دیلاکس", price: "$42.5 / شب", desc: "نزدیک ارگ اربیل، اینترنت پرسرعت و صبحانه." },
+          { art: "family", name: "سوئیت خانوادگی", price: "$65 / شب", desc: "مناسب خانواده‌ها و گروه‌ها با دو اتاق و نشیمن." },
+          { art: "vip", name: "پکیج VIP", price: "$95 / شب", desc: "ترانسفر فرودگاهی و خدمات شبانه‌روزی." }
+        ]
+      },
+      en: {
+        dir: "ltr", lang: "en",
+        badge: "Sales Website Demo — Erbil",
+        title: "Hotel Ava Erbil; Modern Hospitality for Every Traveler",
+        lead: "White-label showcase for Erbil hotel owners featuring 4 languages, clear rates, direct call, and WhatsApp leads.",
+        wa: `WhatsApp: ${WA_HANDLE}`,
+        call: "Call: 07504340441",
+        order: "Order Hotel Website",
+        footer: `Commercial demo branded as Hotel Ava — ${WA_HANDLE}`,
+        note: "Hotel branding, photos, and rates are replaced with your property details before launch.",
+        waMsg: "Hello, I would like to order a custom hotel website in Erbil based on the Ava demo.",
+        rooms: [
+          { art: "deluxe", name: "Deluxe Room", price: "$42.5 / night", desc: "Near Erbil Citadel with fast Wi-Fi and breakfast." },
+          { art: "family", name: "Family Suite", price: "$65 / night", desc: "Ideal for families and groups with two rooms and lounge." },
+          { art: "vip", name: "VIP Package", price: "$95 / night", desc: "Airport transfer and 24/7 concierge service." }
+        ]
+      }
+    };
+
+    function renderLang(code) {
+      const data = I18N[code] || I18N.ku;
+      document.documentElement.lang = data.lang;
+      document.documentElement.dir = data.dir;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === code);
+      });
+
+      document.getElementById("t-badge").textContent = data.badge;
+      document.getElementById("t-title").textContent = data.title;
+      document.getElementById("t-lead").textContent = data.lead;
+      document.getElementById("btn-wa").textContent = data.wa;
+      document.getElementById("btn-call").textContent = data.call;
+      document.getElementById("btn-order").textContent = data.order;
+      document.getElementById("t-footer").textContent = data.footer;
+      document.getElementById("t-note").textContent = data.note;
+
+      const waUrl = `https://wa.me/${PHONE_INTL}?text=${encodeURIComponent(data.waMsg)}`;
+      document.getElementById("btn-wa").href = waUrl;
+      document.getElementById("btn-order").onclick = () => window.open(waUrl, "_blank", "noopener");
+
+      const roomsEl = document.getElementById("rooms");
+      roomsEl.innerHTML = data.rooms.map(r => `
+        <article class="card">
+          <div class="card-media">${ART[r.art] || ""}</div>
+          <div class="card-body">
+            <h3>${r.name}</h3>
+            <div class="price">${r.price}</div>
+            <p class="meta">${r.desc}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => renderLang(btn.dataset.lang));
+    });
+
+    renderLang("ku");
+  </script>
+</body>
+</html>
